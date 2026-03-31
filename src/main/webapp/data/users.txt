@@ -1,0 +1,3 @@
+admin:admin123:ADMIN
+test:123456:RIDER
+mufmoh:123456:OPERATOR
